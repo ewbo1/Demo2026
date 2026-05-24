@@ -10,13 +10,11 @@ using System.Windows.Forms;
 
 namespace Demo
 {
-    public partial class Autorization : Form
+    public partial class ProductCard : UserControl
     {
-        public Autorization()
+        public ProductCard()
         {
             InitializeComponent();
         }
-
-        
     }
 }
